@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive SVG Path Data Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<h1>SVG Path Builder</h1>
+<p>Construct and inspect SVG path strings visually</p>
+</header>
+<main class="main">
+<section class="panel">
+<h2>Commands</h2>
+<div class="toolbar">
+<button type="button" id="btn-m">Move (M)</button>
+<button type="button" id="btn-l">Line (L)</button>
+<button type="button" id="btn-c">Cubic (C)</button>
+<button type="button" id="btn-z">Close (Z)</button>
+<button type="button" id="btn-undo" class="btn-secondary">Undo</button>
+<button type="button" id="btn-clear" class="btn-secondary">Clear</button>
+</div>
+<div class="list-container">
+<ul id="command-list" class="command-list"></ul>
+</div>
+</section>
+<section class="panel">
+<h2>Canvas</h2>
+<div class="canvas-wrap">
+<svg id="preview-svg" viewBox="0 0 400 300">
+<path id="preview-path" d=""></path>
+<g id="preview-handles"></g>
+</svg>
+</div>
+<p class="hint">Click or drag on the canvas to add or move points</p>
+</section>
+<section class="panel full">
+<h2>Path Data</h2>
+<div class="code-row">
+<input type="text" id="path-output" readonly>
+<button type="button" id="btn-copy">Copy Code</button>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
